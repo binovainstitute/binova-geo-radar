@@ -1,0 +1,14 @@
+{
+  "chatgpt": {
+    "prompts": ["top3", "mentioned", "top3", "absent", "mentioned"],
+    "competitors": "Alpha Advisory, Beta Consulting, PT Contoh Nusantara"
+  },
+  "gemini": {
+    "prompts": ["top3", "top3", "mentioned", "mentioned", "absent"],
+    "competitors": ["Alpha Advisory", "Gamma Strategy"]
+  },
+  "claude": {
+    "prompts": ["mentioned", "absent", "mentioned", "absent", "top3"],
+    "competitors": "Beta Consulting, Delta Partners"
+  }
+}

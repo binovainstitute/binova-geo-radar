@@ -1,0 +1,7 @@
+# PT Contoh Nusantara
+> Konsultan strategi arus kas dan profitabilitas untuk perusahaan menengah Indonesia.
+
+## Layanan Utama
+- Diagnosis arus kas dan siklus konversi kas (CCC)
+- Penataan struktur harga dan margin kotor
+- Stress-test kapasitas utang (DSCR) dan ekspansi cabang
