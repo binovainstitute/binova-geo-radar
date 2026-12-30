@@ -4,7 +4,7 @@
 *By [Binova Institute](https://binovainstitute.com/) (PT Inovasi Berdampak Besar)*
 
 [![License: Apache 2.0](https://img.shields.io/badge/Code_License-Apache_2.0-blue.svg)](LICENSE)
-[![License: CC BY-SA 4.0](https://img.shields.io/badge/Framework_License-CC_BY--SA_4.0-lightgrey.svg)](LICENSE-DOCS)
+[![License: CC BY-SA 4.0](https://img.shields.io/badge/Framework_License-CC_BY--SA_4.0-lightgrey.svg)](LICENSE-CONTENT)
 [![Live Web App](https://img.shields.io/badge/Live_App-binovainstitute.com%2Fgeo--radar-059669.svg)](https://binovainstitute.com/geo-radar/)
 
 ## English Overview
@@ -35,7 +35,7 @@ python3 scripts/geo_radar.py --mode report --brand "PT Contoh Nusantara" --url "
 ## Dual License
 
 - **Code (`scripts/`, `tests/`):** Apache License 2.0 ([LICENSE](LICENSE))
-- **Framework, Skill & Documentation (`SKILL.md`, `references/`, `README.md`):** Creative Commons Attribution-ShareAlike 4.0 International ([LICENSE-DOCS](LICENSE-DOCS))
+- **Framework, Skill & Documentation (`SKILL.md`, `references/`, `README.md`):** Creative Commons Attribution-ShareAlike 4.0 International ([LICENSE-CONTENT](LICENSE-CONTENT))
 
 ## Binova Open-Source Ecosystem / Ekosistem Open-Source Binova
 
